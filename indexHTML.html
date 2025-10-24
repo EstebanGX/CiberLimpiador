@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Mi Empresa</title>
+    <!-- Enlace a tu archivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Enlace a Font Awesome para los iconos de redes sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="company-banner">
+            <!-- La imagen de la empresa como fondo -->
+        </div>
+        <div class="profile-section">
+            <div class="profile-info">
+                <div class="profile-picture"></div>
+                <h1 class="company-name">Ciber Limpiador</h1>
+            </div>
+            <div class="social-links">
+                <a href="https://instagram.com/tuempresa" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/tuempresa" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                
+                <a href="https://youtube.com/tuempresa" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </header>
+  
+
+    <main class="main-content">
+    <section class="services">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>Servicio de limpieza Basico:Nos sentramos unicamente en una limpieza superficial (NO NOS DESACEMOS DE NINGUNA PLAGA).</li>
+            <li>Servicio limpieza Medio:Se realiza una limpieza mas profunda ,reparaciones basicas y el extermino de plagas NO AVANZADAS.</li>
+            <li>Servicio de limpieza Alto:No solo limpiamos a fondo, tambien resolvemos problemas tecnicos de alta complegidad y ademas exterminamos plagas complejas(plaga zombie, piratas espaciales, ratas espaciales y robots asesinos) que no sean de alto riesgo (imvacion tyranida y nido xenomorfo) .</li>
+        </ul>
+    </section>
+        <section class="subscribe-section">
+            <h2>¡Únete a Nuestra Comunidad Premium!</h2>
+            <p>Accede a contenido exclusivo, descuentos especiales y mucho más suscribiéndote a nuestra página. ¡Es fácil y seguro con Mercado Pago!</p>
+            
+            <!-- Botón de Suscripción (Aquí iría la integración real de Mercado Pago) -->
+            <button id="mercadoPagoButton" class="mercado-pago-button">Suscríbete Ahora</button>
+            
+            <div class="mercado-pago-info">
+                <img src="https://imgmp.mlstatic.com/org-img/banners/ar/medios/online/468X60.jpg" alt="Mercado Pago" width="100">
+                <p>Pago seguro con Mercado Pago.</p>
+            </div>
+            <!-- Aquí es donde la API de Mercado Pago podría inyectar su widget o redirigir -->
+            <div id="checkout-pro-container"></div>
+        </section>
+
+        <section class="about-us">
+            <h2>Acerca de Nosotros</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Aquí puedes agregar más información sobre tu empresa, tus valores y tu misión.</p>
+        </section>
+
+
+
+        <!-- Puedes agregar más secciones como productos, testimonios, contacto, etc. -->
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2023 Nombre de Mi Empresa. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Este script es un PLACEHOLDER. La integración real de Mercado Pago
+        // requiere el SDK de Mercado Pago y un backend para procesar el pago.
+
+        document.getElementById('mercadoPagoButton').addEventListener('click', function() {
+            alert('¡Has hecho clic en Suscribirte! La integración real de Mercado Pago se activaría aquí.');
+            
+            // Ejemplo de cómo iniciar el checkout de Mercado Pago (ESTO ES SOLO UN EJEMPLO, NECESITA IMPLEMENTACIÓN REAL)
+            // if (window.MercadoPago) {
+            //     // Crear una preferencia de pago en tu backend y luego iniciar el checkout
+            //     // fetch('/create_preference', { method: 'POST' })
+            //     // .then(response => response.json())
+            //     // .then(preference => {
+            //     //     const mp = new MercadoPago('TU_PUBLIC_KEY', {
+            //     //         locale: 'es-AR'
+            //     //     });
+            //     //     mp.checkout({
+            //     //         preference: {
+            //     //             id: preference.id
+            //     //         },
+            //     //         render: {
+            //     //             container: '#checkout-pro-container', // Donde se renderizará el botón o widget
+            //     //             label: 'Pagar con Mercado Pago',
+            //     //         }
+            //     //     });
+            //     // });
+            // } else {
+            //     console.error('MercadoPago SDK no cargado.');
+            // }
+        });
+    </script>
+
+</body>
+</html>

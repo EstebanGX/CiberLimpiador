@@ -1,0 +1,164 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #898282;
+}
+
+.header {
+    width: 100%;
+    background-color: #012024;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 20px; /* Espacio para el contenido debajo del banner */
+}
+
+.company-banner {
+    width: 100%;
+    height: 250px; /* Altura del banner */
+    background-image:url(baner.png); /* Reemplaza con tu imagen */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: -50px; /* Superpone la sección de perfil sobre el banner */
+    position: relative;
+    z-index: 10;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+}
+
+.profile-picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #039a9277;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    object-fit: cover;
+    background-image:url(fotoPerfil.png) ; /* Reemplaza con la foto de perfil */
+    background-size: cover;
+    background-position: center;
+}
+
+.company-name {
+    margin-left: 20px;
+    font-size: 2em;
+    font-weight: bold;
+    color: #dccaca;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.social-links a {
+    color: #333;
+    font-size: 2em;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #007bff; /* Color al pasar el mouse */
+}
+
+/* Colores específicos para redes sociales si lo deseas */
+.social-links .fa-instagram { color: #cd334f; }
+.social-links .fa-facebook { color: #176ee0c6; }
+.social-links .fa-youtube { color: #FF0000; }
+
+.main-content {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #75f3f3;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.subscribe-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e9f7fe;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.subscribe-section h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+    font-size: 2.2em;
+}
+
+.subscribe-section p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.mercado-pago-button {
+    background-color: #009ee3; /* Color de Mercado Pago */
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none; /* Para que parezca un botón si es un enlace */
+    display: inline-block;
+}
+
+.mercado-pago-button:hover {
+    background-color: #007bb6;
+}
+
+.mercado-pago-info {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #333;
+    color: #fc0000;
+    font-size: 0.9em;
+}
+
+.about-us, .services {
+    margin-bottom: 30px;
+}
+
+.about-us h2, .services h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.services ul {
+    list-style: none;
+    padding: 0;
+}
+
+.services li {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 4px solid #007bff;
+    border-radius: 4px;
+}
